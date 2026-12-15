@@ -1,0 +1,31 @@
+product_name,product_type,rating,review_text,issue_category
+TrailFlex Bottle,Water Bottle,2,"The lid leaks when I put the bottle sideways in my backpack.",Durability
+UrbanCarry Backpack,Backpack,2,"One of the shoulder straps started tearing after a month of normal use.",Durability
+BrightDesk Lamp,Desk Lamp,2,"The hinge became loose and the lamp would not stay in position.",Durability
+SwiftCharge Cable,Charging Cable,1,"The connector stopped working after several weeks of careful use.",Durability
+CloudRest Pillow,Travel Pillow,2,"The outer fabric developed a hole after only a few trips.",Durability
+GripPro Phone Stand,Phone Stand,2,"The rubber feet peeled off and the stand began sliding across the desk.",Durability
+MealMate Lunch Box,Lunch Box,2,"The compartments are difficult to open without spilling food.",Usability
+QuickFold Organizer,Storage Organizer,2,"The instructions are confusing and I struggled to assemble it.",Usability
+PocketPlanner Notebook,Notebook,3,"The page layout makes it hard to find the sections I need quickly.",Usability
+EasyPour Kettle,Electric Kettle,2,"The water level markings are difficult to see while filling it.",Usability
+SnapFit Bike Mount,Bicycle Accessory,2,"Attaching the mount requires too many steps and takes a long time.",Usability
+ClearView Desk Mirror,Desk Mirror,3,"The adjustment controls are awkward to reach when the mirror is mounted.",Usability
+SoundNest Earbuds,Wireless Earbuds,2,"The audio becomes distorted when I increase the volume.",Performance
+SpeedTrack Mouse,Computer Mouse,2,"The cursor movement becomes inconsistent during fast movements.",Performance
+CoolBreeze Fan,Portable Fan,2,"The fan barely moves enough air to cool my desk area.",Performance
+PowerPeak Charger,Phone Charger,2,"Charging takes much longer than I expected with my phone.",Performance
+FocusKey Keyboard,Computer Keyboard,2,"The keys sometimes register a press several moments late.",Performance
+FitTrack Bottle,Bottle Accessory,2,"The temperature display takes too long to update after adding ice.",Performance
+FlexSeat Cushion,Seat Cushion,2,"The cushion feels uncomfortable during longer periods of sitting.",Comfort
+SoftStep Insoles,Shoe Accessory,2,"The insoles create pressure under my feet after a short walk.",Comfort
+SleepEase Mask,Sleep Mask,2,"The fabric feels scratchy against my face while sleeping.",Comfort
+WarmWave Gloves,Winter Gloves,2,"The material feels stiff and makes my fingers uncomfortable.",Comfort
+ErgoLift Wrist Rest,Desk Accessory,2,"The surface feels too hard when I rest my wrists on it.",Comfort
+BreezeFit Headband,Sports Accessory,2,"The headband feels tight and uncomfortable during exercise.",Comfort
+EcoSip Travel Mug,Travel Mug,2,"The price seems high compared with similar mugs that include more features.",Value
+StudyLight Lamp,Desk Lamp,3,"The lamp costs more than expected for its limited brightness settings.",Value
+MiniTool Kit,Tool Kit,2,"The kit is expensive considering how few tools are included.",Value
+Everyday Tote,Tote Bag,3,"The bag costs noticeably more than other options with similar storage space.",Value
+SmartTag Holder,Accessory Holder,2,"The material and design do not seem worth the price.",Value
+Portable Whiteboard,Whiteboard,3,"The product is useful but the price feels excessive for its size.",Value
